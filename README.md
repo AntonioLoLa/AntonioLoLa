@@ -4,8 +4,8 @@ Software engineer moving into applied AI, based in Barcelona.
 
 I have spent two years at **EXTE**, an AdTech company, building its internal platform end to
 end: APIs, integrations, geospatial data and the interfaces the team works in. I am now doing an
-**MSc in Artificial Intelligence** (UNIR) and an AI internship at **Sopra Steria**, building an
-agentic support resolver. What I care about is the part of AI that has to be measured: evaluation
+**MSc in Artificial Intelligence** (UNIR), and I have just finished an AI internship at
+**Sopra Steria**, where I built an agentic support resolver. What I care about is the part of AI that has to be measured: evaluation
 against a baseline, control over what an agent may do, and systems that hold up in production.
 
 **[Portfolio](https://antoniolola-portfolio.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/antonio-lozano-larrubia)** · **[CV](https://antoniolola-portfolio.vercel.app/CV/CV_EN-ANTONIO_LOZANO_LARRUBIA.pdf)**
